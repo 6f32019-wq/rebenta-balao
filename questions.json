@@ -1,0 +1,91 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Como se chama a perda de potência de um sinal durante a propagação?",
+    "opcoes": ["Atenuação", "Interferência", "Distorção", "Ruído"],
+    "correta": 0,
+    "explicacao": "A atenuação é a diminuição da amplitude (potência) do sinal à medida que se propaga pelo meio."
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual o modo de transmissão que permite comunicação em ambos os sentidos ao mesmo tempo?",
+    "opcoes": ["Simplex", "Half-duplex", "Full-duplex", "Unidirecional"],
+    "correta": 2,
+    "explicacao": "No full-duplex os dados fluem nos dois sentidos simultaneamente (ex.: chamada telefónica)."
+  },
+  {
+    "id": 3,
+    "pergunta": "Na multiplexação por divisão de frequência (FDM), o que é partilhado entre os canais?",
+    "opcoes": ["O tempo", "A frequência", "O código", "A amplitude"],
+    "correta": 1,
+    "explicacao": "No FDM cada canal ocupa uma faixa de frequências diferente do espectro disponível."
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual a alteração de um sinal que provoca a mudança da sua forma de onda?",
+    "opcoes": ["Atenuação", "Distorção", "Ruído branco", "Atraso de propagação"],
+    "correta": 1,
+    "explicacao": "A distorção altera a forma do sinal, dificultando a recuperação correta da informação."
+  },
+  {
+    "id": 5,
+    "pergunta": "Numa transmissão simplex, os dados circulam em quantos sentidos?",
+    "opcoes": ["Dois sentidos simultâneos", "Dois sentidos alternados", "Um único sentido", "Quatro sentidos"],
+    "correta": 2,
+    "explicacao": "Simplex = comunicação unidirecional (ex.: televisão, rádio)."
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual técnica de multiplexação atribui intervalos de tempo diferentes a cada fonte?",
+    "opcoes": ["FDM", "WDM", "TDM", "CDM"],
+    "correta": 2,
+    "explicacao": "TDM (Time Division Multiplexing) divide o tempo em slots atribuídos a cada canal."
+  },
+  {
+    "id": 7,
+    "pergunta": "O que caracteriza a transmissão half-duplex?",
+    "opcoes": [
+      "Só um sentido possível",
+      "Dois sentidos, mas não ao mesmo tempo",
+      "Dois sentidos simultâneos",
+      "Apenas sinais analógicos"
+    ],
+    "correta": 1,
+    "explicacao": "Half-duplex permite ida e volta, mas um sentido de cada vez (ex.: walkie-talkie)."
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual parâmetro de um sinal senoidal se refere ao número de ciclos por segundo?",
+    "opcoes": ["Amplitude", "Frequência", "Fase", "Período"],
+    "correta": 1,
+    "explicacao": "A frequência (medida em Hz) indica quantos ciclos completos ocorrem por segundo."
+  },
+  {
+    "id": 9,
+    "pergunta": "A modulação que varia a amplitude da portadora chama-se:",
+    "opcoes": ["FM", "PM", "AM", "PSK"],
+    "correta": 2,
+    "explicacao": "AM (Amplitude Modulation) altera a amplitude da onda portadora de acordo com o sinal."
+  },
+  {
+    "id": 10,
+    "pergunta": "Qual perturbação se refere a sinais indesejados que se sobrepõem ao sinal útil?",
+    "opcoes": ["Atenuação", "Distorção de fase", "Interferência / Ruído", "Atraso de grupo"],
+    "correta": 2,
+    "explicacao": "Ruído e interferência são sinais indesejados que degradam a qualidade da comunicação."
+  },
+  {
+    "id": 11,
+    "pergunta": "Na codificação de linha, o que representa tipicamente o nível de tensão de um sinal digital?",
+    "opcoes": ["A frequência da portadora", "Os bits 0 e 1", "A fase da onda", "A largura de banda"],
+    "correta": 1,
+    "explicacao": "Os níveis de tensão (ou polaridade) são usados para representar os bits 0 e 1."
+  },
+  {
+    "id": 12,
+    "pergunta": "Qual das opções NÃO é um tipo de multiplexação comum?",
+    "opcoes": ["FDM", "TDM", "WDM", "ADM"],
+    "correta": 3,
+    "explicacao": "FDM, TDM e WDM são técnicas reais. ADM não é uma técnica padrão de multiplexação."
+  }
+]

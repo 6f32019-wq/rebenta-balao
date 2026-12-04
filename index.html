@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rebenta o Balão | Características Físicas e Tipos de Transmissão de Dados</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho institucional -->
+  <header class="header">
+    <h1>AUTOMAÇÃO E COMPUTADORES</h1>
+    <div class="subtitulo">Curso Profissional de Técnico de Eletrónica, Automação e Computadores</div>
+    <div class="ufcd">UFCD 6127 – Redes – Comunicação de dados</div>
+    <div class="subtitulo" style="margin-top:6px; font-weight:600;">
+      Características Físicas e Tipos de Transmissão de Dados
+    </div>
+    <div class="logos">
+      <span class="logo-item">Pessoas 2030</span>
+      <span class="logo-item">Portugal 2030</span>
+      <span class="logo-item">União Europeia</span>
+      <span class="logo-item">República Portuguesa</span>
+      <span class="logo-item">aert3</span>
+    </div>
+  </header>
+
+  <main class="game-container">
+
+    <!-- Ecrã de início -->
+    <section id="ecra-inicio" class="ecra ativo">
+      <h2>🎈 Rebenta o Balão</h2>
+      <p>
+        Testa os teus conhecimentos sobre sinais, codificação, modulação,
+        multiplexação, perturbações do sinal e tipos de transmissão.
+      </p>
+      <ul class="regras">
+        <li>Lê a pergunta no topo do ecrã.</li>
+        <li>As quatro opções aparecem em caixas de cores diferentes.</li>
+        <li>Quatro balões da mesma cor sobem pelo ecrã.</li>
+        <li><strong>Rebenta o balão da cor da resposta certa</strong> antes que escape!</li>
+        <li>Cada resposta correta vale 10 pontos.</li>
+        <li>No final vês a tua pontuação e uma breve avaliação.</li>
+      </ul>
+      <button id="btn-comecar" class="btn">Começar o jogo</button>
+    </section>
+
+    <!-- Área de jogo -->
+    <section id="ecra-jogo" style="display:none;">
+      <div class="score-bar">
+        <span>Pergunta <span id="numero-pergunta">1</span> / <span id="total-perguntas">12</span></span>
+        <span>Pontuação: <span id="pontuacao">0</span></span>
+      </div>
+
+      <div class="pergunta-box">
+        <h2 id="pergunta">Carregando pergunta...</h2>
+      </div>
+
+      <div id="baloes-area" class="baloes-area" aria-label="Zona dos balões"></div>
+
+      <div id="opcoes" class="opcoes-container"></div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <div class="controlos">
+        <button id="btn-proxima" class="btn" disabled style="display:none;">Próxima pergunta →</button>
+      </div>
+    </section>
+
+    <!-- Ecrã final -->
+    <section id="ecra-fim" class="ecra">
+      <h2>Fim do jogo!</h2>
+      <p id="resultado-final" style="font-size:1.4rem; font-weight:700; color:#00b4d8;"></p>
+      <p id="mensagem-final"></p>
+      <button id="btn-reiniciar" class="btn">Jogar novamente</button>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Recurso digital – UFCD 6127 | Características Físicas e Tipos de Transmissão de Dados<br />
+    Grupo de trabalho · Pode ser editado através do ficheiro <code>questions.json</code>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
